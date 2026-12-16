@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "インターン選考課題",
-  description: "インターン選考課題のアプリ",
+  title: "引っ越し手続きナビ",
+  description: "大学入学で一人暮らしを始める人のための手続きチェックリスト",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
